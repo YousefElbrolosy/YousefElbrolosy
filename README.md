@@ -67,25 +67,27 @@ These are some of my university projects.
 | Computer and Network Security | [DDoS Detector System](https://github.com/GUC-CSEN1001-S26/project-team035) |
 
 
-
-## ✨ Quantum Computing Projects
-
-- [Quantum Memory Game](https://github.com/YousefElbrolosy/Quantum-Memory-Game)
-- [Quantum Ludo Game](https://github.com/YousefElbrolosy/Quantum-Ludo)
-- [Solving Vehicle Routing Problem using QAOA](https://github.com/YousefElbrolosy/VRP)
-- [Gradient Ascent Pulse Engineering with Feedback Package](https://github.com/YousefElbrolosy/feedback-grape)
-- [Carpon Capture using VQE](https://github.com/YousefElbrolosy/carbon-capturing-alex-hackathon)
-- [Time Series Prediction using QGRU](https://github.com/FamALouiz/Quantum-Training-Pipeline)
-
 ## AI, ML and Software Engineering
 Here are some of the projects I worked on:
 
+- [Geothermal Energy Favourability Model](https://github.com/YousefElbrolosy/geo-thermal)
+- [Legal Document Analysis using GenAI](https://github.com/YousefElbrolosy/legal-document-analysis-using-genAI)
+- [Stock Prices ETL](https://github.com/YousefElbrolosy/stock-prices-data-engineering-project)
 - [Disease Prediction Model](https://github.com/YousefElbrolosy/CodeAlpha_Disease_Prediction_from_Medical_Data)
 - [Credit Scoring Model](https://github.com/YousefElbrolosy/CodeAlpha_Credit_Scoring_Model)
 - [Speech Emotion Recognition Model](https://github.com/YousefElbrolosy/CodeAlpha_Emotion_Recognition_from_Speech)
 - [Gold Prediction Model](https://github.com/YousefElbrolosy/gold_prices_prediction_model)
 - [Fashion E-commerce Website](https://github.com/YousefElbrolosy/ecommerce)
 - [Furniture E-commerce Website](https://github.com/YousefElbrolosy/ecommerce-app)
+
+## ✨ Quantum Computing Projects
+
+- [Gradient Ascent Pulse Engineering with Feedback Package](https://github.com/YousefElbrolosy/feedback-grape)
+- [Time Series Prediction using QGRU](https://github.com/FamALouiz/Quantum-Training-Pipeline)
+- [Quantum Memory Game](https://github.com/YousefElbrolosy/Quantum-Memory-Game)
+- [Quantum Ludo Game](https://github.com/YousefElbrolosy/Quantum-Ludo)
+- [Solving Vehicle Routing Problem using QAOA](https://github.com/YousefElbrolosy/VRP)
+- [Carpon Capture using VQE](https://github.com/YousefElbrolosy/carbon-capturing-alex-hackathon)
 
 
 ## 🌐 Socials:
@@ -96,6 +98,9 @@ Here are some of the projects I worked on:
 Check out the quantum computing community I co-founded at my university:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/company/qubit-guc-quantum-computing-club) 
+
+and the Educational Youtube Channel I co-founded:
+[Youtube Channel](https://www.youtube.com/@%D8%A7%D9%84%D8%AD%D9%88%D8%B3%D8%A8%D8%A9_%D8%A7%D9%84%D9%83%D9%85%D9%88%D9%85%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9)
 
 
 # 💻 Tech Stack:
