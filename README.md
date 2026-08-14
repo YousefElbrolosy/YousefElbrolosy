@@ -1,8 +1,10 @@
 # 💫 About Me:
-- I'm a passion-driven student interested in quantum computing, AI, and software engineering.
+- I'm a passion-driven student interested in AI, ML and software engineering.
 - Ex Intern and Bachelor Student at the Max Planck Institute for the Science of Light.
+- Ex Full Stack Intern at Cubic Information Systems
 - I am also a former professional tennis player at Al-Ahly Club 🦅
 - I play the electric guitar 🎸
+- I am a Physics Nerd
 
 # 🎯 Projects
 Below are some of my university and personal projects. 
